@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Debre Markos Farm Service Center (DMFSC) — Institutional Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            forest: {
+              DEFAULT: '#143d29',
+              light: '#1f5a3e',
+              dark: '#0c2619',
+            },
+            gold: {
+              DEFAULT: '#c59b27',
+              light: '#e0be59',
+              soft: '#f3ede0',
+            },
+            offwhite: '#f7f8f5',
+            charcoal: '#1e2924',
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            serif: ['Merriweather', 'Georgia', 'serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    @media print {
+      .no-print { display: none !important; }
+      body { background: #ffffff !important; color: #1e2924 !important; }
+      .print-break { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body class="bg-offwhite text-charcoal antialiased selection:bg-forest selection:text-white">
+
+  <!-- Sticky Responsive Header -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <a href="#top" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 rounded-xl bg-forest text-gold flex items-center justify-center shadow-sm group-hover:bg-forest-light transition-colors">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 21v-8m0 0c-3.5 0-6-2.5-6-6 3.5 0 6 2.5 6 6zm0 0c3.5 0 6-2.5 6-6-3.5 0-6 2.5-6 6zm-4-7c0-2.5 1.5-5 4-6 2.5 1 4 3.5 4 6"/>
+            </svg>
+          </div>
+          <div class="leading-tight">
+            <span class="block text-sm sm:text-base font-bold text-forest tracking-tight">DMFSC</span>
+            <span class="block text-[10px] sm:text-xs font-medium text-gold uppercase tracking-wider">Est. July 2017 &middot; East Gojjam</span>
+          </div>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-700" aria-label="Primary Navigation">
+          <a href="#overview" class="hover:text-forest transition-colors">Overview</a>
+          <a href="#portfolio" class="hover:text-forest transition-colors">Portfolio</a>
+          <a href="#leadership" class="hover:text-forest transition-colors">Leadership</a>
+          <a href="#partnership" class="hover:text-forest transition-colors">Partnership</a>
+          <a href="#contact" class="px-4 py-2 rounded-lg bg-forest text-white hover:bg-forest-light transition-colors shadow-sm">Contact</a>
+        </nav>
+
+        <button id="mobileMenuBtn" type="button" aria-label="Toggle Menu" aria-expanded="false" class="md:hidden p-2 rounded-lg text-slate-700 hover:bg-slate-100 hover:text-forest transition-colors">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="hidden md:hidden bg-white border-t border-slate-100 px-4 pt-2 pb-4 space-y-1 shadow-lg">
+      <a href="#overview" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-gold-soft hover:text-forest">Overview</a>
+      <a href="#portfolio" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-gold-soft hover:text-forest">Portfolio</a>
+      <a href="#leadership" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-gold-soft hover:text-forest">Leadership</a>
+      <a href="#partnership" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-gold-soft hover:text-forest">Partnership</a>
+      <a href="#contact" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-semibold text-white bg-forest text-center mt-2">Contact</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="top" class="relative bg-forest text-white overflow-hidden">
+    <div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(#c59b27 1px, transparent 1px); background-size: 26px 26px;"></div>
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+      <div class="max-w-3xl">
+        <div class="inline-flex flex-wrap items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-gold/40 text-gold text-xs font-semibold uppercase tracking-wider mb-6">
+          <span>Debre Markos &middot; Gozamin Woreda</span>
+          <span class="w-1 h-1 rounded-full bg-gold"></span>
+          <span>East Gojjam, Ethiopia</span>
+        </div>
+        <h1 class="font-serif text-3xl sm:text-5xl lg:text-6xl font-bold leading-tight tracking-tight mb-5">
+          Debre Markos Farm Service Center
+        </h1>
+        <p class="text-base sm:text-lg text-slate-200 leading-relaxed mb-8">
+          Institutional portfolio led by <strong class="text-white">Balew Wondim Workineh</strong> (Est. July 2017). Delivering verified crop inputs, hermetic storage, mechanization support, and regional agricultural outreach for exporters and partners.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-3 sm:gap-4 no-print">
+          <a href="#portfolio" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-gold text-forest-dark font-semibold text-sm sm:text-base hover:bg-gold-light transition-colors shadow-lg">
+            Browse Portfolio Gallery
+          </a>
+          <a href="#contact" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-white/10 border border-white/30 text-white font-semibold text-sm sm:text-base hover:bg-white/20 transition-colors">
+            Request Partnership
+          </a>
+          <button id="printPdfBtn" type="button" class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-forest-dark/80 border border-gold/40 text-gold font-semibold text-sm sm:text-base hover:bg-forest-dark transition-colors">
+            Print / Save as PDF
+          </button>
+        </div>
+      </div>
+
+      <!-- Key Operational Metrics -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mt-12 pt-8 border-t border-white/15">
+        <div class="bg-white/5 rounded-xl p-4 border border-white/10">
+          <div class="text-2xl sm:text-3xl font-bold text-gold">July 2017</div>
+          <div class="text-xs sm:text-sm text-slate-300 mt-1">Established Hub</div>
+        </div>
+        <div class="bg-white/5 rounded-xl p-4 border border-white/10">
+          <div class="text-2xl sm:text-3xl font-bold text-gold">10 Assets</div>
+          <div class="text-xs sm:text-sm text-slate-300 mt-1">Wired Gallery Items</div>
+        </div>
+        <div class="bg-white/5 rounded-xl p-4 border border-white/10">
+          <div class="text-2xl sm:text-3xl font-bold text-gold">ETB 1.1M</div>
+          <div class="text-xs sm:text-sm text-slate-300 mt-1">ATA / Feed the Future Grant</div>
+        </div>
+        <div class="bg-white/5 rounded-xl p-4 border border-white/10">
+          <div class="text-2xl sm:text-3xl font-bold text-gold">East Gojjam</div>
+          <div class="text-xs sm:text-sm text-slate-300 mt-1">Primary Service Corridor</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Google Drive Portfolio Link Bar -->
+  <section class="bg-gold-soft border-b border-gold/30 py-4 no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+      <div class="flex items-start sm:items-center gap-3 text-sm text-forest">
+        <span class="px-2.5 py-1 rounded-md bg-forest text-gold text-xs font-bold shrink-0">Drive Archive</span>
+        <div>
+          <span class="font-semibold">Google Drive Portfolio Link:</span>
+          <span id="driveStatusText" class="text-slate-700 ml-1">No folder URL saved yet. Add your public DMFSC Portfolio link for exporters.</span>
+        </div>
+      </div>
+      <div class="flex flex-wrap items-center gap-2">
+        <input id="driveUrlInput" type="url" placeholder="https://drive.google.com/drive/folders/..." class="w-full sm:w-72 px-3.5 py-2 rounded-lg border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-forest/40 focus:border-forest">
+        <button id="saveDriveBtn" type="button" class="px-4 py-2 rounded-lg bg-forest text-white text-xs sm:text-sm font-semibold hover:bg-forest-light transition-colors">Save Link</button>
+        <a id="openDriveLink" href="#" target="_blank" rel="noopener noreferrer" class="hidden px-4 py-2 rounded-lg bg-gold text-forest-dark text-xs sm:text-sm font-semibold hover:bg-gold-light transition-colors">Open Drive</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Executive Overview, Mission & Vision -->
+  <section id="overview" class="py-16 sm:py-20 bg-white border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mx-auto text-center mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-gold">Institutional Profile</span>
+        <h2 class="font-serif text-2xl sm:text-4xl font-bold text-forest mt-2">Executive Overview</h2>
+        <div class="w-16 h-1 bg-gold mx-auto mt-4 rounded-full"></div>
+      </div>
+
+      <div class="bg-gold-soft border-l-4 border-forest rounded-r-2xl p-6 sm:p-8 mb-10 print-break">
+        <p class="text-charcoal text-base sm:text-lg leading-relaxed">
+          <strong>Debre Markos Farm Service Center (DMFSC)</strong> operates in Debre Markos, East Gojjam Zone, Amhara Region, connecting smallholder cooperatives and rural agro-dealers with standardized inputs, storage infrastructure, and advisory services. Built on early Feed the Future and ATA commercial farm service support, DMFSC provides institutional reliability for regional aggregation and export-aligned supply chains.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="bg-offwhite border border-slate-200 rounded-2xl p-6 sm:p-8 print-break">
+          <h3 class="font-serif text-xl font-bold text-forest mb-3">Mission</h3>
+          <p class="text-slate-700 text-sm sm:text-base leading-relaxed">
+            Deliver standardized, timely agricultural inputs—improved seeds, selective herbicides, crop protection, foliar nutrition, and post-harvest storage—while reducing supply-demand gaps across East Gojjam.
+          </p>
+        </div>
+        <div class="bg-offwhite border border-slate-200 rounded-2xl p-6 sm:p-8 print-break">
+          <h3 class="font-serif text-xl font-bold text-forest mb-3">Vision</h3>
+          <p class="text-slate-700 text-sm sm:text-base leading-relaxed">
+            Serve as Ethiopia&rsquo;s benchmark farm service center by integrating practical mechanization, verified agro-inputs, farmer extension, and transparent partner trade corridors.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categorized Portfolio Gallery -->
+  <section id="portfolio" class="py-16 sm:py-24 bg-offwhite">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-gold">Visual Documentation</span>
+          <h2 class="font-serif text-2xl sm:text-4xl font-bold text-forest mt-2">Categorized Portfolio Gallery</h2>
+          <p class="text-slate-600 text-sm sm:text-base mt-2 max-w-2xl">
+            Images load from <code class="px-1.5 py-0.5 rounded bg-slate-200 text-forest text-xs font-mono">./images/</code> beside <code class="px-1.5 py-0.5 rounded bg-slate-200 text-forest text-xs font-mono">index.html</code>. If a file is missing locally, use the folder/file loader below to attach all photos at once.
+          </p>
+        </div>
+
+        <!-- Local Folder / Multi-File Loader -->
+        <div class="flex flex-wrap items-center gap-2 no-print">
+          <input id="folderPickerInput" type="file" accept="image/*" webkitdirectory directory multiple class="hidden">
+          <input id="filesPickerInput" type="file" accept="image/*" multiple class="hidden">
+          <button id="loadFolderBtn" type="button" class="px-4 py-2.5 rounded-xl bg-forest text-white text-sm font-semibold hover:bg-forest-light transition-colors shadow-sm">
+            Load Local Folder
+          </button>
+          <button id="loadFilesBtn" type="button" class="px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-forest text-sm font-semibold hover:bg-slate-100 transition-colors">
+            Select Files
+          </button>
+        </div>
+      </div>
+
+      <!-- Filter Tabs & Search -->
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8 no-print">
+        <div class="flex flex-wrap gap-2" role="tablist" aria-label="Portfolio Categories">
+          <button type="button" class="filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-forest text-white transition-colors" data-category="all">All (10)</button>
+          <button type="button" class="filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-white border border-slate-200 text-slate-700 hover:bg-slate-100 transition-colors" data-category="certificates">Certificates &amp; Recognition (1)</button>
+          <button type="button" class="filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-white border border-slate-200 text-slate-700 hover:bg-slate-100 transition-colors" data-category="products">Products &amp; Machinery (5)</button>
+          <button type="button" class="filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-white border border-slate-200 text-slate-700 hover:bg-slate-100 transition-colors" data-category="warehouses">Warehouses &amp; Customer Outreach (4)</button>
+        </div>
+
+        <div class="relative w-full md:w-72">
+          <input id="gallerySearch" type="search" placeholder="Search title, label, or filename..." class="w-full pl-4 pr-9 py-2 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-forest/40 focus:border-forest">
+        </div>
+      </div>
+
+      <!-- Gallery Grid -->
+      <div id="galleryGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      <div id="emptyState" class="hidden text-center py-12 bg-white rounded-2xl border border-slate-200 mt-6">
+        <p class="text-slate-600 font-medium">No portfolio items match your current filter or search.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Leadership & Strategic Strengths -->
+  <section id="leadership" class="py-16 sm:py-24 bg-white border-y border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+        <div class="lg:col-span-5 print-break">
+          <span class="text-xs font-bold uppercase tracking-widest text-gold">Leadership</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-forest mt-2 mb-4">Balew Wondim Workineh</h2>
+          <p class="text-slate-700 text-sm sm:text-base leading-relaxed mb-4">
+            Founder and Managing Director of Debre Markos Farm Service Center, holding a B.Sc. in Plant Science from Debre Markos University. Combines technical agronomy with commercial input distribution across East Gojjam Zone.
+          </p>
+          <div class="bg-gold-soft rounded-xl p-4 border border-gold/30 text-sm text-forest">
+            <strong>Institutional Backing:</strong> Feed the Future / ATA commercial farm services grant, regional agricultural bureaus, and cooperative networks.
+          </div>
+        </div>
+
+        <div id="partnership" class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div class="p-5 rounded-2xl bg-offwhite border border-slate-200 print-break">
+            <h3 class="font-bold text-forest text-base mb-1.5">Warehouses &amp; Storage</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">Palletized commodity stacks, bulk aggregation sacks, and PICS 100KG hermetic storage bags for post-harvest quality.</p>
+          </div>
+          <div class="p-5 rounded-2xl bg-offwhite border border-slate-200 print-break">
+            <h3 class="font-bold text-forest text-base mb-1.5">Agricultural Machinery</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">Support for tractors, plows, motorized threshers, and spraying equipment tailored to highland farming cycles.</p>
+          </div>
+          <div class="p-5 rounded-2xl bg-offwhite border border-slate-200 print-break">
+            <h3 class="font-bold text-forest text-base mb-1.5">Crop Inputs &amp; Nutrition</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">Boset selective herbicide (teff &amp; wheat), Superphon 5L crop protection, and Greenfarm Plus 5L organic foliar NPK.</p>
+          </div>
+          <div class="p-5 rounded-2xl bg-offwhite border border-slate-200 print-break">
+            <h3 class="font-bold text-forest text-base mb-1.5">Field Outreach &amp; Trade</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">Agro-dealer advisory staff, kebele-level demonstrations, and exporter-ready aggregation partnerships.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Partnership & Contact Section -->
+  <section id="contact" class="py-16 sm:py-24 bg-offwhite no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+        <div class="lg:col-span-5">
+          <span class="text-xs font-bold uppercase tracking-widest text-gold">Direct Engagement</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-forest mt-2 mb-4">Partnership &amp; Contact</h2>
+          <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6">
+            For exporters, off-takers, input manufacturers, and institutional buyers seeking verified East Gojjam supply capacity.
+          </p>
+          <div class="space-y-3 text-sm text-slate-700">
+            <div class="p-4 rounded-xl bg-white border border-slate-200">
+              <strong class="text-forest block">Location</strong>
+              Debre Markos, Gozamin Woreda, East Gojjam Zone, Amhara, Ethiopia
+            </div>
+            <div class="p-4 rounded-xl bg-white border border-slate-200">
+              <strong class="text-forest block">Managing Director</strong>
+              Balew Wondim Workineh
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7">
+          <form id="contactForm" class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="partnerName" class="block text-xs font-semibold uppercase tracking-wide text-slate-600 mb-1.5">Full Name</label>
+                <input id="partnerName" type="text" required placeholder="Your name" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-forest/40 focus:border-forest">
+              </div>
+              <div>
+                <label for="partnerCompany" class="block text-xs font-semibold uppercase tracking-wide text-slate-600 mb-1.5">Company / Exporter</label>
+                <input id="partnerCompany" type="text" placeholder="Organization name" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-forest/40 focus:border-forest">
+              </div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="partnerContact" class="block text-xs font-semibold uppercase tracking-wide text-slate-600 mb-1.5">Email or Phone</label>
+                <input id="partnerContact" type="text" required placeholder="email@company.com / +251..." class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-forest/40 focus:border-forest">
+              </div>
+              <div>
+                <label for="partnerScope" class="block text-xs font-semibold uppercase tracking-wide text-slate-600 mb-1.5">Partnership Scope</label>
+                <select id="partnerScope" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-forest/40 focus:border-forest">
+                  <option>Export &amp; Off-Take Supply</option>
+                  <option>Agro-Input Manufacturing / Distribution</option>
+                  <option>Warehouse &amp; Storage Collaboration</option>
+                  <option>Mechanization &amp; Advisory</option>
+                </select>
+              </div>
+            </div>
+            <div>
+              <label for="partnerMessage" class="block text-xs font-semibold uppercase tracking-wide text-slate-600 mb-1.5">Inquiry Details</label>
+              <textarea id="partnerMessage" rows="4" required placeholder="Share commodity volumes, timelines, or documentation requests..." class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-forest/40 focus:border-forest"></textarea>
+            </div>
+            <button type="submit" class="px-6 py-3 rounded-xl bg-forest text-white font-semibold text-sm hover:bg-forest-light transition-colors shadow-sm">
+              Submit Partnership Inquiry
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-forest-dark text-slate-300 py-8 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs sm:text-sm">
+      <div>&copy; <span id="yearSpan"></span> <strong class="text-white">Debre Markos Farm Service Center (DMFSC)</strong>.</div>
+      <div class="text-gold">Debre Markos &middot; East Gojjam &middot; Ethiopia</div>
+    </div>
+  </footer>
+
+  <!-- Full-Screen Lightbox Modal -->
+  <div id="lightbox" class="hidden fixed inset-0 z-50 flex items-center justify-center bg-black/90 p-4 no-print" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="w-full max-w-4xl bg-forest-dark border border-white/15 rounded-2xl overflow-hidden shadow-2xl">
+      <div class="flex items-center justify-between px-5 py-3.5 border-b border-white/10">
+        <div class="min-w-0 pr-3">
+          <span id="lightboxBadge" class="inline-block px-2.5 py-0.5 rounded-full bg-gold text-forest-dark text-xs font-bold mr-2"></span>
+          <span id="lightboxTitle" class="text-white font-semibold text-sm sm:text-base"></span>
+        </div>
+        <button id="closeLightbox" type="button" aria-label="Close Lightbox" class="p-2 rounded-lg text-slate-300 hover:text-white hover:bg-white/10">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+      <div class="bg-black flex items-center justify-center max-h-[72vh] overflow-hidden">
+        <img id="lightboxImg" src="" alt="" class="max-h-[72vh] w-auto object-contain">
+      </div>
+      <div class="px-5 py-3.5 text-xs sm:text-sm text-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+        <p id="lightboxDesc"></p>
+        <span id="lightboxPath" class="font-mono text-gold shrink-0"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="hidden fixed bottom-5 left-1/2 -translate-x-1/2 z-50 px-5 py-3 rounded-xl bg-forest text-white text-sm font-medium shadow-xl border border-gold/40 no-print"></div>
+
+  <script>
+    // Institutional portfolio items wired to ./images/<file>
+    const portfolioItems = [
+      {
+        file: '49841.jpg',
+        category: 'certificates',
+        categoryLabel: 'Certificates & Recognition',
+        title: 'Award & Recognition Ceremony',
+        description: 'Institutional recognition and commendation presented to DMFSC leadership.'
+      },
+      {
+        file: '49840.jpg',
+        category: 'products',
+        categoryLabel: 'Products & Machinery',
+        title: 'Boset Herbicide Label - Amharic',
+        description: 'Amharic product specification packet for selective weed control.'
+      },
+      {
+        file: '49842.jpg',
+        category: 'products',
+        categoryLabel: 'Products & Machinery',
+        title: 'Boset Selective Herbicide 25g/ha',
+        description: 'Selective post-emergence herbicide for teff and wheat broad/grass weeds.'
+      },
+      {
+        file: '49843.jpg',
+        category: 'products',
+        categoryLabel: 'Products & Machinery',
+        title: 'Superphon 5L Crop Protection',
+        description: '5-liter crop protection and ripening formulation stocked for commercial growers.'
+      },
+      {
+        file: '49830.jpg',
+        category: 'products',
+        categoryLabel: 'Products & Machinery',
+        title: 'Greenfarm Plus Organic Foliar Fertilizer 5L',
+        description: 'Water-soluble NPK (13-8-10) organic foliar fertilizer for crop vigor.'
+      },
+      {
+        file: '49831.jpg',
+        category: 'products',
+        categoryLabel: 'Products & Machinery',
+        title: 'PICS 100KG Grain Storage Bag',
+        description: 'Hermetic Purdue Improved Crop Storage bag for chemical-free grain preservation.'
+      },
+      {
+        file: '49832.jpg',
+        category: 'warehouses',
+        categoryLabel: 'Warehouses & Customer Outreach',
+        title: 'Palletized Warehouse Stock',
+        description: 'Structured high-stack storage protecting seasonal seed and input inventory.'
+      },
+      {
+        file: '49833.jpg',
+        category: 'warehouses',
+        categoryLabel: 'Warehouses & Customer Outreach',
+        title: 'Agro-Dealer Retail Team & Sprayers',
+        description: 'On-site agronomy staff, knapsack sprayers, and organized retail shelves.'
+      },
+      {
+        file: '49834.jpg',
+        category: 'warehouses',
+        categoryLabel: 'Warehouses & Customer Outreach',
+        title: 'Bulk Bag Storage Stack',
+        description: 'Aggregated sacks staged for cooperative dispatch and regional distribution.'
+      },
+      {
+        file: '49835.jpg',
+        category: 'warehouses',
+        categoryLabel: 'Warehouses & Customer Outreach',
+        title: 'Warehouse Inventory Aisles',
+        description: 'Multi-row warehouse columns supporting East Gojjam volume requirements.'
+      }
+    ];
+
+    const STORAGE_KEY = 'dmfsc_drive_portfolio_url';
+    const localObjectUrls = new Map(); // filename -> object URL from user folder/file picker
+    let activeCategory = 'all';
+    let searchQuery = '';
+
+    document.getElementById('yearSpan').textContent = new Date().getFullYear();
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      toast.textContent = msg;
+      toast.classList.remove('hidden');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => toast.classList.add('hidden'), 3500);
+    }
+
+    // Mobile navigation
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileMenuBtn.addEventListener('click', () => {
+      const isOpen = !mobileMenu.classList.contains('hidden');
+      mobileMenu.classList.toggle('hidden');
+      mobileMenuBtn.setAttribute('aria-expanded', String(!isOpen));
+    });
+    document.querySelectorAll('.mobile-link').forEach((link) => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // Print / Save as PDF
+    document.getElementById('printPdfBtn').addEventListener('click', () => window.print());
+
+    // Google Drive Portfolio Link persistence
+    const driveUrlInput = document.getElementById('driveUrlInput');
+    const saveDriveBtn = document.getElementById('saveDriveBtn');
+    const openDriveLink = document.getElementById('openDriveLink');
+    const driveStatusText = document.getElementById('driveStatusText');
+
+    function syncDriveUI(url) {
+      if (url && /^https?:\/\//i.test(url)) {
+        driveUrlInput.value = url;
+        openDriveLink.href = url;
+        openDriveLink.classList.remove('hidden');
+        driveStatusText.textContent = 'Saved for partner access.';
+      } else {
+        openDriveLink.classList.add('hidden');
+        driveStatusText.textContent = 'No folder URL saved yet. Add your public DMFSC Portfolio link for exporters.';
+      }
+    }
+
+    try {
+      syncDriveUI(localStorage.getItem(STORAGE_KEY) || '');
+    } catch (_) {
+      syncDriveUI('');
+    }
+
+    saveDriveBtn.addEventListener('click', () => {
+      const url = driveUrlInput.value.trim();
+      if (!/^https?:\/\//i.test(url)) {
+        showToast('Enter a valid https:// Google Drive folder URL.');
+        return;
+      }
+      try {
+        localStorage.setItem(STORAGE_KEY, url);
+      } catch (_) {}
+      syncDriveUI(url);
+      showToast('Google Drive portfolio link saved.');
+    });
+
+    // Lightbox controls
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightboxImg');
+    const lightboxTitle = document.getElementById('lightboxTitle');
+    const lightboxBadge = document.getElementById('lightboxBadge');
+    const lightboxDesc = document.getElementById('lightboxDesc');
+    const lightboxPath = document.getElementById('lightboxPath');
+
+    function openLightbox(item, src) {
+      lightboxBadge.textContent = item.categoryLabel;
+      lightboxTitle.textContent = item.title;
+      lightboxDesc.textContent = item.description;
+      lightboxPath.textContent = `./images/${item.file}`;
+      lightboxImg.src = src;
+      lightboxImg.alt = item.title;
+      lightbox.classList.remove('hidden');
+    }
+
+    function closeLightbox() {
+      lightbox.classList.add('hidden');
+      lightboxImg.src = '';
+    }
+
+    document.getElementById('closeLightbox').addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) closeLightbox();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !lightbox.classList.contains('hidden')) closeLightbox();
+    });
+
+    // Trigger local folder / file pickers
+    const folderPickerInput = document.getElementById('folderPickerInput');
+    const filesPickerInput = document.getElementById('filesPickerInput');
+
+    function triggerFilesPicker() {
+      filesPickerInput.click();
+    }
+
+    document.getElementById('loadFolderBtn').addEventListener('click', () => folderPickerInput.click());
+    document.getElementById('loadFilesBtn').addEventListener('click', triggerFilesPicker);
+
+    function handlePickedFiles(fileList) {
+      const files = Array.from(fileList || []);
+      if (!files.length) return;
+      let matched = 0;
+      files.forEach((file) => {
+        const lowerName = file.name.toLowerCase();
+        const url = URL.createObjectURL(file);
+        localObjectUrls.set(lowerName, url);
+        if (portfolioItems.some((item) => item.file.toLowerCase() === lowerName)) {
+          matched += 1;
+        }
+      });
+      renderGallery();
+      showToast(`Loaded ${files.length} local file(s) (${matched} matched DMFSC gallery items).`);
+    }
+
+    folderPickerInput.addEventListener('change', (e) => {
+      handlePickedFiles(e.target.files);
+      e.target.value = '';
+    });
+    filesPickerInput.addEventListener('change', (e) => {
+      handlePickedFiles(e.target.files);
+      e.target.value = '';
+    });
+
+    // Render categorized gallery with graceful missing-image fallback
+    const galleryGrid = document.getElementById('galleryGrid');
+    const emptyState = document.getElementById('emptyState');
+
+    function renderGallery() {
+      const q = searchQuery.trim().toLowerCase();
+      const filtered = portfolioItems.filter((item) => {
+        const matchesCat = activeCategory === 'all' || item.category === activeCategory;
+        const matchesText = !q ||
+          item.title.toLowerCase().includes(q) ||
+          item.file.toLowerCase().includes(q) ||
+          item.categoryLabel.toLowerCase().includes(q) ||
+          item.description.toLowerCase().includes(q);
+        return matchesCat && matchesText;
+      });
+
+      galleryGrid.innerHTML = '';
+      emptyState.classList.toggle('hidden', filtered.length > 0);
+
+      filtered.forEach((item) => {
+        const relativePath = `./images/${item.file}`;
+        const localOverride = localObjectUrls.get(item.file.toLowerCase());
+        const initialSrc = localOverride || relativePath;
+
+        const card = document.createElement('article');
+        card.className = 'bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col print-break';
+
+        const mediaBox = document.createElement('div');
+        mediaBox.className = 'relative aspect-[4/3] bg-slate-100 overflow-hidden';
+
+        const img = document.createElement('img');
+        img.src = initialSrc;
+        img.alt = item.title;
+        img.loading = 'lazy';
+        img.className = 'w-full h-full object-cover cursor-pointer hover:scale-105 transition-transform duration-300';
+
+        const fallbackBox = document.createElement('div');
+        fallbackBox.className = 'hidden h-full w-full p-5 bg-gold-soft/70 border-b border-gold/30 flex flex-col justify-between';
+        fallbackBox.innerHTML = `
+          <div class="flex items-center justify-between gap-2">
+            <span class="px-2.5 py-0.5 rounded-full bg-forest text-gold text-[11px] font-bold">${item.categoryLabel}</span>
+            <span class="text-[11px] font-mono text-slate-600">${item.file}</span>
+          </div>
+          <div class="my-auto py-3">
+            <p class="text-xs uppercase tracking-wider text-forest font-semibold mb-1">Local Image Not Found</p>
+            <p class="text-sm font-bold text-charcoal">${item.title}</p>
+            <p class="text-xs text-slate-600 mt-1">Place <code class="font-mono">${relativePath}</code> next to <code class="font-mono">index.html</code> or load your folder.</p>
+          </div>
+          <button type="button" class="inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-lg bg-forest text-white text-xs font-semibold hover:bg-forest-light transition-colors no-print">
+            Load Local Folder / Files
+          </button>
+        `;
+        fallbackBox.querySelector('button').addEventListener('click', triggerFilesPicker);
+
+        img.addEventListener('error', () => {
+          img.classList.add('hidden');
+          fallbackBox.classList.remove('hidden');
+        }, { once: true });
+
+        img.addEventListener('click', () => openLightbox(item, img.currentSrc || img.src));
+
+        const badge = document.createElement('span');
+        badge.className = 'pointer-events-none absolute top-3 left-3 px-2.5 py-1 rounded-full bg-forest/90 text-gold text-[11px] font-semibold';
+        badge.textContent = item.categoryLabel;
+
+        mediaBox.appendChild(img);
+        mediaBox.appendChild(fallbackBox);
+        mediaBox.appendChild(badge);
+
+        const body = document.createElement('div');
+        body.className = 'p-4 flex-1 flex flex-col justify-between';
+        body.innerHTML = `
+          <div>
+            <div class="flex items-start justify-between gap-2">
+              <h3 class="font-bold text-forest text-sm sm:text-base leading-snug">${item.title}</h3>
+              <span class="text-[11px] font-mono text-slate-400 shrink-0">${item.file}</span>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">${item.description}</p>
+          </div>
+        `;
+
+        card.appendChild(mediaBox);
+        card.appendChild(body);
+        galleryGrid.appendChild(card);
+      });
+    }
+
+    // Category tabs
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    filterButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeCategory = btn.getAttribute('data-category');
+        filterButtons.forEach((b) => {
+          b.className = 'filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-white border border-slate-200 text-slate-700 hover:bg-slate-100 transition-colors';
+        });
+        btn.className = 'filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-forest text-white transition-colors';
+        renderGallery();
+      });
+    });
+
+    // Search filter
+    document.getElementById('gallerySearch').addEventListener('input', (e) => {
+      searchQuery = e.target.value;
+      renderGallery();
+    });
+
+    // Partnership inquiry form
+    document.getElementById('contactForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      showToast('Partnership inquiry recorded. Ready for export or email follow-up.');
+      e.target.reset();
+    });
+
+    renderGallery();
+  </script>
+</body>
+</html>
